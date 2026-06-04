@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KANTAMSETTI YAMINI LAKSHMI - Portfolio</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            /* Dark blue background for the header */
+            background-color: #09325c; 
+            text-align: center;
+            padding: 40px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: hwb(180 91% 7%); /* White text for name */
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1a2530;
+            background-color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #46148b;
+            color: #fff;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: #ebecf1f6;
+            margin-bottom: 30px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+
+        /* About Content */
+        .about-content {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .about-content p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        /* Skills */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .skills-list li {
+            background: #e1f0fa;
+            color: #2980b9;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+        }
+
+        /* Projects Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: #fff;
+            border-top: 4px solid #3498db;
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+        .project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card h3 {
+            color: #071c79;
+            margin-bottom: 10px;
+        }
+
+        .project-card a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .project-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Certifications */
+        .cert-card {
+            background: #fff;
+            border-left: 5px solid #27ae60;
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .cert-card h3 {
+            color: #27ae60;
+            margin-bottom: 5px;
+        }
+
+        /* Contact */
+        .contact-info {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .contact-item {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+
+        .contact-item strong {
+            display: block;
+            color: #120422;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .contact-item a {
+            color: #8136ad;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #09325c;
+            color: #ccc;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            nav a { padding: 8px 15px; font-size: 0.9rem; }
+            h2 { font-size: 1.5rem; }
+        }
+        body {
+    background-image: url('back ground.PNG');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+    </style>
+</head>
+<body>
+
+    <!-- Header with Name and Navigation -->
+    <header>
+        <h1>KANTAMSETTI YAMINI LAKSHMI</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+            <a href="https://github.com/24A31A05ED" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/yaminikantamsetti6229b732a" target="_blank">LinkedIn</a>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>B.Tech student with a strong interest in Web Development and a solid foundation in Python programming.
+Passionate about problem-solving and actively practicing Data Structures and Algorithms.
+Focused on building responsive and user-friendly web applications using modern web technologies.
+Eager to improve continuously and contribute to real-world development projects.</p>
+                <p><strong>Location:</strong> Kothapeta, Andhra Pradesh – 533228</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <ul class="skills-list">
+                <li>C</li>
+                <li>Java</li>
+                <li>Python</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>MongoDB</li>
+                <li>TensorFlow</li>
+                <li>Git & GitHub</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <h3>Task Manager Frontend</h3>
+                    <p>Frontend application for task management using modern web technologies.</p>
+                    <img src="Task manager.jpg" alt="Task Manager" />
+                    <a href="https://github.com/24A31A05ED/task-manager-frontend" target="_blank">View on GitHub</a>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <h3>Medical Shop Billing System</h3>
+                    <p>A complete billing management solution for medical shops.</p>
+                    <img src="Medical.PNG" alt="Medical Shop" />
+                    <a href="https://github.com/24A31A05ED/Medical-shop-billing-management-system" target="_blank">View on GitHub</a>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <h3>E-commerce Platform</h3>
+                    <p>Full-featured e-commerce web application.</p>
+                    <img src="Ecommerce.jpeg" alt="E-commerce Platform" />
+                    <a href="https://github.com/24A31A05ED/ecommerce" target="_blank">View on GitHub</a>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <h3>Career Guidance</h3>
+                    <p>Platform to provide career guidance to students and professionals.</p>
+                    <img src="career.PNG" alt="Career Guidance" />
+                    <a href="https://github.com/24A31A05ED/career-guidance" target="_blank">View on GitHub</a>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <h3>CyberGuard Backend</h3>
+                    <p>Backend services for the CyberGuard security application.</p>
+                    <img src="Cyber.jpg" alt="Cyber Guard Detection" />
+                    
+                    <a href="https://github.com/24A31A05ED/cyberguard-backend" target="_blank">View on GitHub</a>
+                </div>
+                <!-- Project 7 -->
+                <div class="project-card">
+                    <h3>Blog Platform</h3>
+                    <p>A platform for creating and sharing blog posts.</p>
+                    <img src="Blog.jpg" alt="Blog Platform" />
+                    <a href="https://github.com/24A31A05ED/Blog-Platform" target="_blank">View on GitHub</a>
+                </div>
+                <!-- Project 8 -->
+                <div class="project-card">
+                    <h3>AI Generated Snake Game</h3>
+                    <p>A Snake game built with React and AI integration.</p>
+                     <img src="snake.jpg" alt="AI Generated Snake Game" />
+                    <a href="https://github.com/24A31A05ED/AI-generated-Snake-game-with-React" target="_blank">View on GitHub</a>
+                </div>
+                <!-- Project 9 -->
+                <div class="project-card">
+                    <h3>Women Safety Tools</h3>
+                    <p>Applications designed to enhance women's safety.</p>
+                    <img src="women safety.PNG" alt="Women Safety Tools" />
+                    <a href="https://github.com/24A31A05ED/women-safety-tools" target="_blank">View on GitHub</a>
+                </div>
+                <!-- Project 10 -->
+                <div class="project-card">
+                    <h3>Unbiased AI</h3>
+                    <p>Project focused on creating unbiased AI models.</p>
+                    <img src="unbias.jpeg" alt="Unbiased AI" />
+
+                    <a href="https://github.com/Nexora-AI-Unbased-AI/Unbiased-ai" target="_blank">View on GitHub</a>
+                </div>
+                <!-- Project 11 -->
+                <!-- Project 12 -->
+                <div class="project-card">
+                    <h3>Simple Calculator</h3>
+                    <p>A basic calculator application.</p>
+                    <img src="calculator.jpg" alt="Simple Calculator" />
+                    <a href="https://github.com/24A31A05ED/simple-calculator" target="_blank">View on GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <div class="container">
+            <h2>Certifications & Achievements</h2>
+            
+            <div class="cert-card">
+                <h3>NPTEL Programming in Java</h3>
+                <p>Consolidated score of 92% and earned the Golden Badge.</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>Python for Beginners</h3>
+                <p>Completed the certification course on Python fundamentals.</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>Google AI/ML Virtual Internship</h3>
+                <p>Completed the virtual internship offered through Edu Skills Foundation.</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>IM1B Green Internship</h3>
+                <p>Received certificate of completion.</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>National-Level Workshop on AI</h3>
+                <p>Certificate of participation for application development with AI and essential skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Email</strong>
+                    <a href="mailto:yaminilakshmikantamsetti@gmail.com">yaminilakshmikantamsetti@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Phone</strong>
+                    <a href="tel:+919032051884">9032051884</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Location</strong>
+                    <span>Kothapeta, Andhra Pradesh – 533228</span>
+                </div>
+                <div class="contact-item">
+                    <strong>LinkedIn</strong>
+                    <a href="https://www.linkedin.com/in/yaminikantamsetti6229b732a" target="_blank">linkedin.com/in/yaminikantamsetti</a>
+                </div>
+                <div class="contact-item">
+                    <strong>GitHub</strong>
+                    <a href="https://github.com/24A31A05ED" target="_blank">github.com/24A31A05ED</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 KANTAMSETTI YAMINI LAKSHMI. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
